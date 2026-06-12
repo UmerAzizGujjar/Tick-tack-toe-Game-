@@ -1,0 +1,56 @@
+body{
+    background-color: #9CB080;
+    margin: 0%;
+    padding: 0%;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+}
+.index{
+    width: 100px;
+    height: 100px;
+    margin: 5px;
+    border: 1px ;
+    border-radius: 20%;
+    font-size: 60px;
+    color: rebeccapurple;
+    background-color: white;
+
+}
+
+#game{
+    display: grid;
+    grid-template-columns: repeat(3,100px);
+    gap: 10px;
+}
+
+#reset{
+    margin-top: 50px;
+    height: 40px;
+    width: 80px;
+    background-color: black;
+    border-radius: 10px;
+}
+
+#msg{
+   color: burlywood;
+}
+
+.hidden{
+   visibility: hidden;
+}
+
+button{
+    height: 40px;
+    width: 100px;
+    background-color: black;
+    border-radius: 10px;
+    color: wheat;
+
+}
+
+
